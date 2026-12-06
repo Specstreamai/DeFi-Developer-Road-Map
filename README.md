@@ -208,6 +208,7 @@
 - [Crypto Telegram & Discord Channels & Chats](https://telegra.ph/Crypto-Telegram-Channels--Chats-04-19)
 - [Slitherin: Slither Detectors by Pessimistic.io](https://github.com/pessimistic-io/slitherin)
 - [WTF Solidity](https://github.com/AmazingAng/WTF-Solidity)
+- [SpecStream](https://specstream.ai): Live web data engine with cited web search, page extraction, structured datasets, and MCP support for teams and AI agents.
 
 #### Smart Contract Standards
 
